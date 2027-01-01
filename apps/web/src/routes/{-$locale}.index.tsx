@@ -1,6 +1,8 @@
 import type { FC } from "react";
 
 import { Icon } from "@iconify-icon/react";
+import { css, cx } from "@sandwich-ui/core/css";
+import { container } from "@sandwich-ui/core/patterns";
 import {
   Button,
   Mark,
@@ -9,8 +11,6 @@ import {
   TooltipPositioner,
   TooltipTrigger,
 } from "@sandwich-ui/react";
-import { css, cx } from "@sandwich-ui/styled-system/css";
-import { container } from "@sandwich-ui/styled-system/patterns";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { LogoIcon } from "../components/common/icon";

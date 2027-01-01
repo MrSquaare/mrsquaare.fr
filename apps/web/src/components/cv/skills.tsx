@@ -1,12 +1,12 @@
 import type { FC } from "react";
 
+import { sva } from "@sandwich-ui/core/css";
 import {
   Card,
   CardSection,
   CardSeparator,
   CardTitle,
 } from "@sandwich-ui/react";
-import { sva } from "@sandwich-ui/styled-system/css";
 
 import { skills } from "../../constants/cv";
 import { m } from "../../paraglide/messages";

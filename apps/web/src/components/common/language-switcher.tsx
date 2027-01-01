@@ -1,5 +1,6 @@
 import type { FC } from "react";
 
+import { type RecipeVariantProps, sva } from "@sandwich-ui/core/css";
 import {
   Button,
   Menu,
@@ -8,7 +9,6 @@ import {
   MenuPositioner,
   MenuTrigger,
 } from "@sandwich-ui/react";
-import { type RecipeVariantProps, sva } from "@sandwich-ui/styled-system/css";
 
 import { m } from "../../paraglide/messages";
 import { getLocale, setLocale } from "../../paraglide/runtime";
