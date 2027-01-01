@@ -1,5 +1,11 @@
 # @mrsquaare-fr/web
 
+## 3.0.1
+
+### Patch Changes
+
+- [#57](https://github.com/MrSquaare/mrsquaare.fr/pull/57) [`23e5a26`](https://github.com/MrSquaare/mrsquaare.fr/commit/23e5a265442a78e6adc6566ffde8ad3025aabd99) Thanks [@MrSquaare](https://github.com/MrSquaare)! - Update dependencies
+
 ## 3.0.0
 
 ### Major Changes
