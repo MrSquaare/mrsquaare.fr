@@ -1,4 +1,4 @@
-import { base } from "@mrsquaare/config/oxfmt";
+import { base } from "@mrsquaare/config/oxfmt/base";
 import { defineConfig } from "oxfmt";
 
 export default defineConfig({

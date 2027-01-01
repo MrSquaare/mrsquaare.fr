@@ -1,4 +1,6 @@
-import { base, react, tanstackRouter } from "@mrsquaare/config/oxlint";
+import { base } from "@mrsquaare/config/oxlint/base";
+import { react } from "@mrsquaare/config/oxlint/react";
+import { tanstackRouter } from "@mrsquaare/config/oxlint/tanstack-router";
 import { defineConfig } from "oxlint";
 
 export default defineConfig({
