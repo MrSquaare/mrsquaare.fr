@@ -1,6 +1,8 @@
+import { base } from "@mrsquaare/config/oxfmt";
 import { defineConfig } from "oxfmt";
 
 export default defineConfig({
+  ...base,
   ignorePatterns: [
     ".agents/**",
     "**/CHANGELOG.md",
@@ -11,18 +13,4 @@ export default defineConfig({
     "apps/web/styled-system/**",
     "pnpm-lock.yaml",
   ],
-  sortImports: {
-    groups: [
-      "type-import",
-      ["value-builtin", "value-external"],
-      "type-internal",
-      "value-internal",
-      ["type-parent", "type-sibling", "type-index"],
-      ["value-parent", "value-sibling", "value-index"],
-      "unknown",
-    ],
-    internalPattern: ["@/"],
-    newlinesBetween: true,
-    order: "asc",
-  },
 });

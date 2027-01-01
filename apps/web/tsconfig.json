@@ -1,26 +1,11 @@
 {
-  "include": ["**/*.ts", "**/*.tsx"],
+  "extends": ["@mrsquaare/config/tsconfig/base", "@mrsquaare/config/tsconfig/react"],
   "compilerOptions": {
-    "target": "ES2022",
-    "jsx": "react-jsx",
-    "module": "ESNext",
+    "allowJs": true,
     "paths": {
       "@/*": ["./src/*"]
     },
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
-    "types": ["vite/client"],
-    /* Bundler mode */
-    "moduleResolution": "bundler",
-    "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
-    "noEmit": true,
-    "allowJs": true,
-    /* Linting */
-    "skipLibCheck": true,
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true
-  }
+    "types": ["vite/client"]
+  },
+  "include": ["**/*.ts", "**/*.tsx"]
 }

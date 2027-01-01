@@ -9,5 +9,6 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - "@sandwich-ui/core@0.3.0"
   - "@sandwich-ui/react@0.6.0"
+  - "@mrsquaare/config@0.1.0"
 
 savePrefix: ""
