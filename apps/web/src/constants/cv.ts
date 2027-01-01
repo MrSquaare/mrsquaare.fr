@@ -2,9 +2,6 @@ import type { Education } from "../types/education";
 import type { Experience } from "../types/experience";
 import type { Skill } from "../types/skill";
 
-import { ExperienceType } from "../types/experience";
-import { Technology } from "../types/technology";
-
 export const experiences: Experience[] = [
   {
     company: "Sogeti",
@@ -16,7 +13,7 @@ export const experiences: Experience[] = [
       en: "Web developer",
       fr: "Développeur web",
     },
-    type: ExperienceType.CONTRACT,
+    type: "CONTRACT",
   },
   {
     company: "Bleemeo",
@@ -37,17 +34,12 @@ export const experiences: Experience[] = [
       },
     ],
     startDate: "2021-09",
-    technologies: [
-      Technology.JAVASCRIPT,
-      Technology.TYPESCRIPT,
-      Technology.REACT,
-      Technology.REACT_NATIVE,
-    ],
+    technologies: ["JAVASCRIPT", "TYPESCRIPT", "REACT", "REACT_NATIVE"],
     title: {
       en: "Web and mobile developer",
       fr: "Développeur web et mobile",
     },
-    type: ExperienceType.APPRENTICESHIP,
+    type: "APPRENTICESHIP",
   },
   {
     company: "Bleemeo",
@@ -64,17 +56,12 @@ export const experiences: Experience[] = [
       },
     ],
     startDate: "2021-04",
-    technologies: [
-      Technology.JAVASCRIPT,
-      Technology.TYPESCRIPT,
-      Technology.REACT,
-      Technology.REACT_NATIVE,
-    ],
+    technologies: ["JAVASCRIPT", "TYPESCRIPT", "REACT", "REACT_NATIVE"],
     title: {
       en: "Web and mobile developer",
       fr: "Développeur web et mobile",
     },
-    type: ExperienceType.INTERNSHIP,
+    type: "INTERNSHIP",
   },
   {
     company: "Bleemeo",
@@ -91,12 +78,12 @@ export const experiences: Experience[] = [
       },
     ],
     startDate: "2019-09",
-    technologies: [Technology.GO, Technology.CASSANDRA],
+    technologies: ["GO", "CASSANDRA"],
     title: {
       en: "Software developer",
       fr: "Développeur logiciel",
     },
-    type: ExperienceType.INTERNSHIP,
+    type: "INTERNSHIP",
   },
 ];
 
@@ -130,102 +117,102 @@ export const educations: Education[] = [
 export const skills: Skill[] = [
   {
     level: 4,
-    technology: Technology.HTML,
+    technology: "HTML",
   },
   {
     level: 4,
-    technology: Technology.CSS,
+    technology: "CSS",
   },
   {
     level: 4,
-    technology: Technology.JAVASCRIPT,
+    technology: "JAVASCRIPT",
   },
   {
     level: 4,
-    technology: Technology.TYPESCRIPT,
+    technology: "TYPESCRIPT",
   },
   {
     level: 4,
-    technology: Technology.REACT,
+    technology: "REACT",
   },
   {
     level: 4,
-    technology: Technology.NEXT_JS,
+    technology: "NEXT_JS",
   },
   {
     level: 3,
-    technology: Technology.REMIX,
+    technology: "REMIX",
   },
   {
     level: 2,
-    technology: Technology.ASTRO,
+    technology: "ASTRO",
   },
   {
     level: 3,
-    technology: Technology.SASS,
+    technology: "SASS",
   },
   {
     level: 4,
-    technology: Technology.TAILWIND_CSS,
+    technology: "TAILWIND_CSS",
   },
   {
     level: 3,
-    technology: Technology.PANDA_CSS,
+    technology: "PANDA_CSS",
   },
   {
     level: 3,
-    technology: Technology.REACT_NATIVE,
+    technology: "REACT_NATIVE",
   },
   {
     level: 3,
-    technology: Technology.CAPACITOR,
+    technology: "CAPACITOR",
   },
   {
     level: 3,
-    technology: Technology.NODE_JS,
+    technology: "NODE_JS",
   },
   {
     level: 4,
-    technology: Technology.EXPRESS_JS,
+    technology: "EXPRESS_JS",
   },
   {
     level: 3,
-    technology: Technology.FASTIFY,
+    technology: "FASTIFY",
   },
   {
     level: 3,
-    technology: Technology.NEST_JS,
+    technology: "NEST_JS",
   },
   {
     level: 4,
-    technology: Technology.REST,
+    technology: "REST",
   },
   {
     level: 3,
-    technology: Technology.GRAPHQL,
+    technology: "GRAPHQL",
   },
   {
     level: 2,
-    technology: Technology.DART,
+    technology: "DART",
   },
   {
     level: 2,
-    technology: Technology.FLUTTER,
+    technology: "FLUTTER",
   },
   {
     level: 4,
-    technology: Technology.GIT,
+    technology: "GIT",
   },
   {
     level: 4,
-    technology: Technology.DOCKER,
+    technology: "DOCKER",
   },
   {
     level: 3,
-    technology: Technology.DEVOPS,
+    technology: "DEVOPS",
   },
   {
     level: 1,
-    technology: Technology.AWS,
+    technology: "AWS",
   },
 ];

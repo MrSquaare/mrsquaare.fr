@@ -47,9 +47,9 @@
     "experiences": {
       "title": "Expériences",
       "type": {
-        "0": "Stage",
-        "1": "Alternance",
-        "2": "CDI"
+        "internship": "Stage",
+        "apprenticeship": "Alternance",
+        "contract": "CDI"
       },
       "date": {
         "from-to": "De {fromDate} à {toDate}",

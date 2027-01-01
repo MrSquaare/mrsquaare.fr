@@ -1,33 +1,32 @@
-export enum Technology {
-  HTML,
-  CSS,
-  JAVASCRIPT,
-  TYPESCRIPT,
-  REACT,
-  NEXT_JS,
-  REMIX,
-  ASTRO,
-  SASS,
-  TAILWIND_CSS,
-  PANDA_CSS,
-  REACT_NATIVE,
-  CAPACITOR,
-  NODE_JS,
-  EXPRESS_JS,
-  FASTIFY,
-  NEST_JS,
-  REST,
-  GRAPHQL,
-  DART,
-  FLUTTER,
-  DOCKER,
-  GIT,
-  DEVOPS,
-  GO,
-  CASSANDRA,
-  PROMETHEUS,
-  AWS,
-}
+export type Technology =
+  | "ASTRO"
+  | "AWS"
+  | "CAPACITOR"
+  | "CASSANDRA"
+  | "CSS"
+  | "DART"
+  | "DEVOPS"
+  | "DOCKER"
+  | "EXPRESS_JS"
+  | "FASTIFY"
+  | "FLUTTER"
+  | "GIT"
+  | "GO"
+  | "GRAPHQL"
+  | "HTML"
+  | "JAVASCRIPT"
+  | "NEST_JS"
+  | "NEXT_JS"
+  | "NODE_JS"
+  | "PANDA_CSS"
+  | "PROMETHEUS"
+  | "REACT"
+  | "REACT_NATIVE"
+  | "REMIX"
+  | "REST"
+  | "SASS"
+  | "TAILWIND_CSS"
+  | "TYPESCRIPT";
 
 export type TechnologyInfo = {
   icon: string;

@@ -47,9 +47,9 @@
     "experiences": {
       "title": "Experiences",
       "type": {
-        "0": "Internship",
-        "1": "Apprenticeship",
-        "2": "Permanent contract"
+        "internship": "Internship",
+        "apprenticeship": "Apprenticeship",
+        "contract": "Permanent contract"
       },
       "date": {
         "from-to": "From {fromDate} to {toDate}",
