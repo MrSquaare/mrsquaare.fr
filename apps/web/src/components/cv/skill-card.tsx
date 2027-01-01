@@ -1,6 +1,7 @@
 import type { FC } from "react";
 
 import { Icon } from "@iconify-icon/react";
+import { sva } from "@sandwich-ui/core/css";
 import {
   AspectRatio,
   Card,
@@ -11,7 +12,6 @@ import {
   TooltipPositioner,
   TooltipTrigger,
 } from "@sandwich-ui/react";
-import { sva } from "@sandwich-ui/styled-system/css";
 
 import type { Skill } from "../../types/skill";
 

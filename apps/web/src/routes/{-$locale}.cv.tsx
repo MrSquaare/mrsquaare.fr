@@ -1,12 +1,12 @@
 import type { FC } from "react";
 
+import { css } from "@sandwich-ui/core/css";
 import {
   Navigation,
   NavigationItem,
   NavigationLink,
   NavigationList,
 } from "@sandwich-ui/react";
-import { css } from "@sandwich-ui/styled-system/css";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { LanguageSwitcher } from "@/components/common/language-switcher";

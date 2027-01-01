@@ -1,6 +1,7 @@
 import type { FC } from "react";
 
 import { Icon } from "@iconify-icon/react";
+import { type RecipeVariantProps, sva } from "@sandwich-ui/core/css";
 import {
   Button,
   Menu,
@@ -9,7 +10,6 @@ import {
   MenuPositioner,
   MenuTrigger,
 } from "@sandwich-ui/react";
-import { type RecipeVariantProps, sva } from "@sandwich-ui/styled-system/css";
 
 import { useTheme } from "../../lib/theme/context";
 import { m } from "../../paraglide/messages";

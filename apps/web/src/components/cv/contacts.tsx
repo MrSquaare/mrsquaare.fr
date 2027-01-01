@@ -1,13 +1,13 @@
 import type { FC } from "react";
 
 import { Icon } from "@iconify-icon/react";
+import { sva } from "@sandwich-ui/core/css";
 import {
   Card,
   CardSection,
   CardSeparator,
   CardTitle,
 } from "@sandwich-ui/react";
-import { sva } from "@sandwich-ui/styled-system/css";
 
 import {
   BLUESKY_LINK,

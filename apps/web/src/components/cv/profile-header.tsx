@@ -1,7 +1,7 @@
 import type { FC } from "react";
 
+import { sva } from "@sandwich-ui/core/css";
 import { Avatar, AvatarFallback, AvatarImage } from "@sandwich-ui/react";
-import { sva } from "@sandwich-ui/styled-system/css";
 
 import { m } from "../../paraglide/messages";
 

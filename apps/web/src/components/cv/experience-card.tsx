@@ -1,5 +1,6 @@
 import type { FC } from "react";
 
+import { sva } from "@sandwich-ui/core/css";
 import {
   Card,
   CardDescription,
@@ -7,7 +8,6 @@ import {
   CardSeparator,
   CardTitle,
 } from "@sandwich-ui/react";
-import { sva } from "@sandwich-ui/styled-system/css";
 import { format, parse } from "date-fns";
 
 import type { Experience } from "../../types/experience";
