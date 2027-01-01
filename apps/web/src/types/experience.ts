@@ -1,11 +1,7 @@
 import type { LanguageString } from "./i18n";
 import type { Technology } from "./technology";
 
-export enum ExperienceType {
-  INTERNSHIP,
-  APPRENTICESHIP,
-  CONTRACT,
-}
+export type ExperienceType = "APPRENTICESHIP" | "CONTRACT" | "INTERNSHIP";
 
 export type Experience = {
   company: LanguageString;

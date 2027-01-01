@@ -17,9 +17,9 @@ export type ExperienceCardProps = {
 };
 
 const experiencesTypeMap = {
-  0: m["cv.experiences.type.0"],
-  1: m["cv.experiences.type.1"],
-  2: m["cv.experiences.type.2"],
+  APPRENTICESHIP: m["cv.experiences.type.apprenticeship"],
+  CONTRACT: m["cv.experiences.type.contract"],
+  INTERNSHIP: m["cv.experiences.type.internship"],
 };
 
 const experienceCardRecipe = sva({
