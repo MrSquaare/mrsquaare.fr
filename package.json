@@ -1,14 +1,12 @@
 {
-  "private": true,
   "name": "mrsquaare.fr",
+  "private": true,
   "type": "module",
   "scripts": {
-    "root:check": "eslint . && prettier . --check",
-    "root:check:fix": "eslint . --fix && prettier . --write",
     "dev": "turbo dev --continue",
     "build": "turbo build",
-    "check": "turbo check --continue",
-    "check:fix": "turbo check:fix --continue",
+    "lint": "oxlint && oxfmt --check",
+    "lint:fix": "oxlint --fix && oxfmt",
     "clean": "turbo clean --continue && del-cli node_modules/.cache/ .turbo/ **/.turbo/",
     "deps:update": "taze",
     "deps:upgrade": "taze -w",
@@ -18,14 +16,15 @@
   "devDependencies": {
     "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.2.0",
-    "@mrsquaare-fr/eslint-config": "workspace:*",
     "@stylistic/eslint-plugin": "6.1.2",
+    "@tanstack/eslint-plugin-router": "1.163.1",
     "del-cli": "8.0.1",
-    "eslint": "9.39.5",
-    "prettier": "3.10.3",
+    "eslint-plugin-perfectionist": "5.14.0",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
+    "oxlint-tsgolint": "7.1.2000",
     "taze": "21.4.0",
-    "turbo": "2.11.18",
-    "typescript-eslint": "8.79.0"
+    "turbo": "2.11.18"
   },
   "engines": {
     "node": ">=26"

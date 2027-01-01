@@ -21,7 +21,12 @@ declare module "@tanstack/react-router" {
   }
 }
 
-const rootElement = document.getElementById("app")!;
+const rootElement = document.getElementById("app");
+
+if (rootElement === null) {
+  throw new Error("Failed to render the website: no element has the ID app.");
+}
+
 const root = createRoot(rootElement);
 
 root.render(

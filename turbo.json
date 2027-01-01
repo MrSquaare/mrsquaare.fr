@@ -9,12 +9,6 @@
       "dependsOn": ["^build"],
       "outputs": ["dist/**"]
     },
-    "check": {
-      "cache": false
-    },
-    "check:fix": {
-      "cache": false
-    },
     "clean": {
       "cache": false,
       "outputs": ["dist/**"]

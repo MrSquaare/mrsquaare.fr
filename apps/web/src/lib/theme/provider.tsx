@@ -1,19 +1,10 @@
-import {
-  type FC,
-  type PropsWithChildren,
-  useCallback,
-  useEffect,
-  useMemo,
-  useSyncExternalStore,
-} from "react";
+import type { FC, PropsWithChildren } from "react";
 
-import {
-  localStorageStore,
-  mediaStore,
-  setStoredTheme,
-  type ThemeConfig,
-  ThemeContext,
-} from "./context";
+import { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
+
+import type { ThemeConfig } from "./context";
+
+import { localStorageStore, mediaStore, setStoredTheme, ThemeContext } from "./context";
 
 export type ThemeProviderProps = PropsWithChildren<{
   config: ThemeConfig;
@@ -59,7 +50,5 @@ export const ThemeProvider: FC<ThemeProviderProps> = ({ children, config }) => {
     [config, theme, preferredTheme, resolvedTheme, setTheme],
   );
 
-  return (
-    <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
-  );
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
 };

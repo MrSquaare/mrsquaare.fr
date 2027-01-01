@@ -2,19 +2,9 @@ import type { FC } from "react";
 
 import { Icon } from "@iconify-icon/react";
 import { sva } from "@sandwich-ui/core/css";
-import {
-  Card,
-  CardSection,
-  CardSeparator,
-  CardTitle,
-} from "@sandwich-ui/react";
+import { Card, CardSection, CardSeparator, CardTitle } from "@sandwich-ui/react";
 
-import {
-  BLUESKY_LINK,
-  LINKEDIN_LINK,
-  MAIL,
-  MAIL_LINK,
-} from "../../constants/link";
+import { BLUESKY_LINK, LINKEDIN_LINK, MAIL, MAIL_LINK } from "../../constants/link";
 import { m } from "../../paraglide/messages";
 
 const contactsRecipe = sva({

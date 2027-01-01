@@ -9,7 +9,7 @@ export enum ExperienceType {
 
 export type Experience = {
   company: LanguageString;
-  endDate: null | string;
+  endDate?: string;
   location: LanguageString;
   missions: LanguageString[];
   startDate: string;

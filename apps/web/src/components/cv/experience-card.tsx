@@ -1,13 +1,7 @@
 import type { FC } from "react";
 
 import { sva } from "@sandwich-ui/core/css";
-import {
-  Card,
-  CardDescription,
-  CardSection,
-  CardSeparator,
-  CardTitle,
-} from "@sandwich-ui/react";
+import { Card, CardDescription, CardSection, CardSeparator, CardTitle } from "@sandwich-ui/react";
 import { format, parse } from "date-fns";
 
 import type { Experience } from "../../types/experience";
@@ -41,42 +35,35 @@ const experienceCardRecipe = sva({
   slots: ["title", "missionsList"],
 });
 
-export const ExperienceCard: FC<ExperienceCardProps> = ({
-  experience,
-  language,
-}) => {
+export const ExperienceCard: FC<ExperienceCardProps> = ({ experience, language }) => {
   const classes = experienceCardRecipe();
 
-  const startDateStr = format(
-    parse(experience.startDate, "yyyy-MM", 0),
-    "MMMM yyyy",
-    {
-      locale: dateFnsLocales[language],
-    },
-  );
-  const endDateStr = experience.endDate
-    ? format(parse(experience.endDate, "yyyy-MM", 0), "MMMM yyyy", {
-        locale: dateFnsLocales[language],
-      })
-    : null;
+  const startDateStr = format(parse(experience.startDate, "yyyy-MM", 0), "MMMM yyyy", {
+    locale: dateFnsLocales[language],
+  });
+  const endDateStr =
+    experience.endDate === undefined
+      ? undefined
+      : format(parse(experience.endDate, "yyyy-MM", 0), "MMMM yyyy", {
+          locale: dateFnsLocales[language],
+        });
 
   return (
     <Card>
       <CardSection>
         <CardTitle className={classes.title}>
-          {getLanguageString(experience.title, language)} -{" "}
-          {experiencesTypeMap[experience.type]()}
+          {getLanguageString(experience.title, language)} - {experiencesTypeMap[experience.type]()}
         </CardTitle>
         <CardDescription>
           {getLanguageString(experience.company, language)} -{" "}
           {getLanguageString(experience.location, language)} -{" "}
-          {endDateStr
-            ? m["cv.experiences.date.from-to"]({
+          {endDateStr === undefined
+            ? m["cv.experiences.date.since"]({
+                date: startDateStr,
+              })
+            : m["cv.experiences.date.from-to"]({
                 fromDate: startDateStr,
                 toDate: endDateStr,
-              })
-            : m["cv.experiences.date.since"]({
-                date: startDateStr,
               })}
         </CardDescription>
       </CardSection>

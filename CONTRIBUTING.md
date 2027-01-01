@@ -62,13 +62,11 @@ pnpm --filter @mrsquaare-fr/web typecheck
 Lint and check the format of the code, after a build:
 
 ```shell
-pnpm root:check
-pnpm check
+pnpm lint
 ```
 
 Fix the lint and format issues:
 
 ```shell
-pnpm root:check:fix
-pnpm check:fix
+pnpm lint:fix
 ```

@@ -1,12 +1,7 @@
 import type { FC } from "react";
 
 import { sva } from "@sandwich-ui/core/css";
-import {
-  Card,
-  CardSection,
-  CardSeparator,
-  CardTitle,
-} from "@sandwich-ui/react";
+import { Card, CardSection, CardSeparator, CardTitle } from "@sandwich-ui/react";
 
 import type { LanguageType } from "../../types/i18n";
 
@@ -40,11 +35,7 @@ export const Experiences: FC<ExperiencesProps> = ({ language }) => {
         <CardSection>
           <div className={classes.container}>
             {experiences.map((experience, index) => (
-              <ExperienceCard
-                experience={experience}
-                key={index}
-                language={language}
-              />
+              <ExperienceCard experience={experience} key={index} language={language} />
             ))}
           </div>
         </CardSection>

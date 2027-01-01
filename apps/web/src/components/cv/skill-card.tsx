@@ -66,9 +66,7 @@ export const SkillCard: FC<SkillCardProps> = ({ skill }) => {
               </CardTitle>
             </TooltipTrigger>
             <TooltipPositioner>
-              <TooltipContent>
-                {technologiesInfo[skill.technology].name}
-              </TooltipContent>
+              <TooltipContent>{technologiesInfo[skill.technology].name}</TooltipContent>
             </TooltipPositioner>
           </Tooltip>
         </CardSection>

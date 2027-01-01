@@ -2,11 +2,7 @@ import type { JSX } from "react";
 
 export const LogoIcon = (props: JSX.IntrinsicElements["svg"]) => {
   return (
-    <svg
-      viewBox={"0 0 860 836"}
-      xmlns={"http://www.w3.org/2000/svg"}
-      {...props}
-    >
+    <svg viewBox={"0 0 860 836"} xmlns={"http://www.w3.org/2000/svg"} {...props}>
       <title>MrSquaare-Icon</title>
       <g data-name={"MrSquaare-Icon"} id={"MrSquaare-Icon"}>
         <path

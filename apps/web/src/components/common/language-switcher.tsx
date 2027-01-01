@@ -1,6 +1,7 @@
+import type { RecipeVariantProps } from "@sandwich-ui/core/css";
 import type { FC } from "react";
 
-import { type RecipeVariantProps, sva } from "@sandwich-ui/core/css";
+import { sva } from "@sandwich-ui/core/css";
 import {
   Button,
   Menu,
@@ -46,9 +47,7 @@ const languageSwitcherRecipe = sva({
   },
 });
 
-export type LanguageSwitcherProps = RecipeVariantProps<
-  typeof languageSwitcherRecipe
->;
+export type LanguageSwitcherProps = RecipeVariantProps<typeof languageSwitcherRecipe>;
 
 export const LanguageSwitcher: FC<LanguageSwitcherProps> = (props) => {
   const language = getLocale();
@@ -64,9 +63,7 @@ export const LanguageSwitcher: FC<LanguageSwitcherProps> = (props) => {
           variant={"outlined"}
         >
           {language.toUpperCase()}
-          <span className={classes.srOnly}>
-            {m["common.language.switch"]()}
-          </span>
+          <span className={classes.srOnly}>{m["common.language.switch"]()}</span>
         </Button>
       </MenuTrigger>
       <MenuPositioner>

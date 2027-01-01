@@ -8,7 +8,6 @@ import { Technology } from "../types/technology";
 export const experiences: Experience[] = [
   {
     company: "Sogeti",
-    endDate: null,
     location: "Toulouse, France",
     missions: [],
     startDate: "2023-11",

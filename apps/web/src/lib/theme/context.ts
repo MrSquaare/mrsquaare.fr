@@ -1,11 +1,10 @@
 import { createContext, useContext } from "react";
 
-export type ThemeConfig<Themes extends readonly string[] = readonly string[]> =
-  {
-    defaultDark: Themes[number];
-    defaultLight: Themes[number];
-    themes: Themes;
-  };
+export type ThemeConfig<Themes extends readonly string[] = readonly string[]> = {
+  defaultDark: Themes[number];
+  defaultLight: Themes[number];
+  themes: Themes;
+};
 
 export type ThemeContextType = {
   config: ThemeConfig;
@@ -62,9 +61,7 @@ export const mediaStore = {
   },
 };
 
-export const ThemeContext = createContext<ThemeContextType | undefined>(
-  undefined,
-);
+export const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const useTheme = () => {
   const context = useContext(ThemeContext);

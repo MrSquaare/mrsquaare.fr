@@ -8,9 +8,5 @@
       "name": "web",
       "path": "./apps/web",
     },
-    {
-      "name": "eslint-config",
-      "path": "./packages/eslint-config",
-    },
   ],
 }
