@@ -1,2 +1,3 @@
 [tools]
-node = "22"
+node = "26"
+"npm:corepack" = "0.37.0"

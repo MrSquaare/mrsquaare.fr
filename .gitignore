@@ -1,4 +1,4 @@
-# Node
+# Node.js
 node_modules/
 
 # pnpm
@@ -7,16 +7,21 @@ node_modules/
 # Turborepo
 .turbo/
 
-# Environment variables
-*.env*
+# Build & test outputs
+dist/
+coverage/
 
 # Logs
 *.log
 
-# Editors
+# Environment
+.env*
+!.env.example
+
+# Editors & IDEs
 .idea/
-.vscode/**
+.vscode/*
 !.vscode/extensions.json
 
-# macOS
+# OS
 .DS_Store
