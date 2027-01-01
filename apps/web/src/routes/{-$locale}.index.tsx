@@ -19,7 +19,6 @@ import { ThemeSwitcher } from "../components/common/theme-switcher";
 import { BLUESKY_LINK, GITHUB_LINK, MAIL_LINK } from "../constants/link";
 import { m } from "../paraglide/messages";
 
-// eslint-disable-next-line react-refresh/only-export-components
 const Home: FC = () => {
   return (
     <>

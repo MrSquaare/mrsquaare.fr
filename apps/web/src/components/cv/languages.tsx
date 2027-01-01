@@ -1,11 +1,6 @@
 import type { FC } from "react";
 
-import {
-  Card,
-  CardSection,
-  CardSeparator,
-  CardTitle,
-} from "@sandwich-ui/react";
+import { Card, CardSection, CardSeparator, CardTitle } from "@sandwich-ui/react";
 
 import { m } from "../../paraglide/messages";
 

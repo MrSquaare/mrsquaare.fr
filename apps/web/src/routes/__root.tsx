@@ -1,13 +1,7 @@
 import "../index.css";
-
 import type { FC } from "react";
 
-import {
-  createRootRoute,
-  HeadContent,
-  Outlet,
-  redirect,
-} from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet, redirect } from "@tanstack/react-router";
 import { TanStackRouterDevtools } from "@tanstack/react-router-devtools";
 
 import { getLocale, shouldRedirect } from "@/paraglide/runtime";

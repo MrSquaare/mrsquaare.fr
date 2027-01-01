@@ -18,10 +18,7 @@ MrSquaare's personal website
 
 The website presents MrSquaare and their curriculum vitae, in English and French. It is live at [mrsquaare.fr](https://mrsquaare.fr).
 
-This repository is a monorepo:
-
-- [Website](apps/web)
-- [ESLint configuration](packages/eslint-config)
+The website is in [apps/web](apps/web).
 
 ### Built with
 

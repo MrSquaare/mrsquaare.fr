@@ -26,12 +26,8 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      react: resolve(
-        fileURLToPath(new URL("./node_modules/react", import.meta.url)),
-      ),
-      "react-dom": resolve(
-        fileURLToPath(new URL("./node_modules/react-dom", import.meta.url)),
-      ),
+      react: resolve(fileURLToPath(new URL("./node_modules/react", import.meta.url))),
+      "react-dom": resolve(fileURLToPath(new URL("./node_modules/react-dom", import.meta.url))),
     },
     tsconfigPaths: true,
   },

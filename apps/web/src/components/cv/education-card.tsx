@@ -1,12 +1,7 @@
 import type { FC } from "react";
 
 import { sva } from "@sandwich-ui/core/css";
-import {
-  Card,
-  CardDescription,
-  CardSection,
-  CardTitle,
-} from "@sandwich-ui/react";
+import { Card, CardDescription, CardSection, CardTitle } from "@sandwich-ui/react";
 import { format, parse } from "date-fns";
 
 import type { Education } from "../../types/education";
@@ -30,35 +25,24 @@ const educationCardRecipe = sva({
   slots: ["title"],
 });
 
-export const EducationCard: FC<EducationCardProps> = ({
-  education,
-  language,
-}) => {
+export const EducationCard: FC<EducationCardProps> = ({ education, language }) => {
   const classes = educationCardRecipe();
 
-  const startDateStr = format(
-    parse(education.startDate, "yyyy-MM", new Date()),
-    "MMMM yyyy",
-    {
-      locale: dateFnsLocales[language],
-    },
-  );
-  const endDateStr = format(
-    parse(education.endDate, "yyyy-MM", new Date()),
-    "MMMM yyyy",
-    {
-      locale: dateFnsLocales[language],
-    },
-  );
+  const startDateStr = format(parse(education.startDate, "yyyy-MM", 0), "MMMM yyyy", {
+    locale: dateFnsLocales[language],
+  });
+  const endDateStr = format(parse(education.endDate, "yyyy-MM", 0), "MMMM yyyy", {
+    locale: dateFnsLocales[language],
+  });
 
   return (
     <Card>
       <CardSection>
         <CardTitle className={classes.title}>
           {getLanguageString(education.title, language)}
-          {education.specialty ? (
+          {education.specialty !== undefined && (
             <> - {getLanguageString(education.specialty, language)}</>
-          ) : null}
+          )}
         </CardTitle>
         <CardDescription>
           {getLanguageString(education.school, language)} -{" "}

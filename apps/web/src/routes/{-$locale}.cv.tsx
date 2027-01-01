@@ -1,12 +1,7 @@
 import type { FC } from "react";
 
 import { css } from "@sandwich-ui/core/css";
-import {
-  Navigation,
-  NavigationItem,
-  NavigationLink,
-  NavigationList,
-} from "@sandwich-ui/react";
+import { Navigation, NavigationItem, NavigationLink, NavigationList } from "@sandwich-ui/react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { LanguageSwitcher } from "@/components/common/language-switcher";
@@ -24,7 +19,6 @@ import {
 } from "../components/cv";
 import { getLocale } from "../paraglide/runtime";
 
-// eslint-disable-next-line react-refresh/only-export-components
 const CV: FC = () => {
   const language = getLocale();
 

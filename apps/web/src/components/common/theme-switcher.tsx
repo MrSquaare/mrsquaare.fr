@@ -1,7 +1,8 @@
+import type { RecipeVariantProps } from "@sandwich-ui/core/css";
 import type { FC } from "react";
 
 import { Icon } from "@iconify-icon/react";
-import { type RecipeVariantProps, sva } from "@sandwich-ui/core/css";
+import { sva } from "@sandwich-ui/core/css";
 import {
   Button,
   Menu,
@@ -78,18 +79,8 @@ export const ThemeSwitcher: FC<ThemeSwitcherProps> = (props) => {
           size={"lg"}
           variant={"outlined"}
         >
-          <Icon
-            className={classes.sunIcon}
-            height={"1.2rem"}
-            icon={"ph:sun"}
-            width={"1.2rem"}
-          />
-          <Icon
-            className={classes.moonIcon}
-            height={"1.2rem"}
-            icon={"ph:moon"}
-            width={"1.2rem"}
-          />
+          <Icon className={classes.sunIcon} height={"1.2rem"} icon={"ph:sun"} width={"1.2rem"} />
+          <Icon className={classes.moonIcon} height={"1.2rem"} icon={"ph:moon"} width={"1.2rem"} />
           <span className={classes.srOnly}>{m["common.theme.switch"]()}</span>
         </Button>
       </MenuTrigger>
